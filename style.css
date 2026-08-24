@@ -1,0 +1,31 @@
+.lupa {
+    font-size: 500px;
+    color: gold;
+    -webkit-text-stroke: 20px black;
+}
+.btn1{
+    width: 150px;
+    height: 40px;
+    margin-left: 50px;
+    border-radius: 10px;
+    color: white;
+    background-color: rgb(0, 110, 255);
+    border: none;
+      font-family: Georgia, 'Times New Roman', Times, serif;
+}
+.btn1:hover{
+    background-color: rgb(0, 60, 255);
+}
+.btn2{
+    width: 150px;
+    height: 40px;
+    margin-left: 50px;
+    border-radius: 10px;
+    color: white;
+    background-color: rgb(0, 110, 255);
+    border: none;
+    font-family: Georgia, 'Times New Roman', Times, serif;
+}
+.btn2:hover{
+    background-color: rgb(0, 60, 255); 
+}
